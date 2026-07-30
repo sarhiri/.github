@@ -31,9 +31,9 @@ Armada is designed primarily for machine learning, AI, and data analytics worklo
 
 For an overview of the architecture and design of Armada, and instructions for submitting jobs, see:
 
-- [System overview](https://github.com/armadaproject/armada/blob/master/docs/design.md)
-- [User guide](https://github.com/armadaproject/armada/blob/master/docs/user.md)
-- [Quickstart](https://github.com/armadaproject/armada/blob/master/docs/quickstart/index.md)
+- [System overview](https://armadaproject.io/understanding-armada/architecture)
+- [User guide](https://armadaproject.io/user-guide)
+- [Quickstart](https://armadaproject.io/getting-started)
 
 We expect readers of the documentation to have a basic understanding of Docker and Kubernetes; see, e.g., the following links:
 
